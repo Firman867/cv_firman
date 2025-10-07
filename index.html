@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Curriculum Vitae - Firman Saputra</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .section {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            padding: 20px;
+        }
+
+        .section h2 {
+            margin-top: 0;
+            color: #0056b3;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+
+        /* Tambahan gaya untuk tombol */
+        .btn {
+            background-color: #0056b3;
+            color: white;
+            padding: 8px 12px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background-color: #004494;
+        }
+
+        /* gaya untuk kemampuan */
+        ul {
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Curriculum Vitae</h1>
+
+<div class="section" id="data-pribadi">
+    <h2>DATA PRIBADI</h2>
+    <table>
+        <tr>
+            <th>Nama</th>
+            <td id="nama">Firman Saputra</td>
+        </tr>
+        <tr>
+            <th>Tempat, Tgl Lahir</th>
+            <td id="ttl">Bandung, 21-01-2008</td>
+        </tr>
+        <tr>
+            <th>Jenis Kelamin</th>
+            <td id="jk">Laki-laki</td>
+        </tr>
+        <tr>
+            <th>Alamat</th>
+            <td id="alamat">Kp. Sudimampir RT.06 RW.03</td>
+        </tr>
+        <tr>
+            <th>Agama</th>
+            <td id="agama">Islam</td>
+        </tr>
+        <tr>
+            <th>Tinggi Badan</th>
+            <td id="tinggi">168 CM</td>
+        </tr>
+        <tr>
+            <th>Berat Badan</th>
+            <td id="berat">60 kg</td>
+        </tr>
+        <tr>
+            <th>No. Hp</th>
+            <td id="hp">0895386859463</td>
+        </tr>
+        <tr>
+            <th>Status</th>
+            <td id="status">Pelajar</td>
+        </tr>
+    </table>
+</div>
+
+<div class="section" id="pendidikan">
+    <h2>DATA PENDIDIKAN</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Institusi</th>
+                <th>Periode</th>
+            </tr>
+        </thead>
+        <tbody id="pendidikan-list">
+            <tr>
+                <td>1</td>
+                <td>SMA 2 PADALARANG</td>
+                <td>2024 - 2027</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>SMP KRIDA UTAMA</td>
+                <td>2021 - 2024</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>SD SUKAMAJU</td>
+                <td>2016 - 2021</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<div class="section" id="kemampuan">
+    <h2>KEMAMPUAN</h2>
+    <ul id="kemampuan-list">
+        <li>Kerja sama tim</li>
+        <li>Kemampuan beradaptasi</li>
+    </ul>
+    <button class="btn" onclick="tambahKemampuan()">Tambah Kemampuan</button>
+</div>
+
+<script>
+    // Contoh fungsi JavaScript untuk menambah kemampuan
+    function tambahKemampuan() {
+        const ul = document.getElementById('kemampuan-list');
+        const newItem = document.createElement('li');
+        const kemampuanBaru = prompt("Masukkan kemampuan baru:");
+        if (kemampuanBaru && kemampuanBaru.trim() !== "") {
+            newItem.textContent = kemampuanBaru;
+            ul.appendChild(newItem);
+        } else {
+            alert("Kemampuan tidak boleh kosong");
+        }
+    }
+</script>
+
+</body>
+</html>
